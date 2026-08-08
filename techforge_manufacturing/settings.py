@@ -85,7 +85,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'techforge_manufacturing',
         'USER': 'root',
-        'PASSWORD': 'Evan@2001',
+        'PASSWORD': '******',
         'HOST': 'localhost',
         'PORT': '3306'
     }
